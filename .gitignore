@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# virtualenv
+.venv/
+venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# 本地试文件和导出结果，不提交
+/samples/
+*_veiled.pdf
+
+# OS
+Thumbs.db
+Desktop.ini
